@@ -1,6 +1,6 @@
 # CÀI ĐẶT
 
-## Dự án: VietDocs - Ứng dụng soạn thảo tài liệu trực tuyến
+## Dự án: Google Docs - Ứng dụng soạn thảo tài liệu trực tuyến
 
 ---
 
@@ -349,9 +349,9 @@ CREATE DATABASE vietdocs;
 INSERT INTO users (id, email, password, "fullName", "createdAt", "updatedAt")
 VALUES (
   gen_random_uuid(),
-  'admin@vietdocs.com',
+  'admin@googledocs.local',
   '$2b$10$abcdefghijklmnopqrstuuxxxxxxxxxxxxxxxxxxxxxxxxxx',
-  'Admin VietDocs',
+  'Admin Google Docs',
   CURRENT_TIMESTAMP,
   CURRENT_TIMESTAMP
 );

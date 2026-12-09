@@ -1,7 +1,7 @@
 {
-  "name": "vietdocs-backend",
+  "name": "google-docs-backend",
   "version": "1.0.0",
-  "description": "VietDocs - Google Docs Clone Backend",
+  "description": "Google Docs - Online Collaborative Document Editor Backend",
   "author": "",
   "private": true,
   "license": "UNLICENSED",

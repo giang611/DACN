@@ -1,6 +1,6 @@
 # PHÂN TÍCH VÀ ĐẶC TẢ YÊU CẦU
 
-## Dự án: VietDocs - Ứng dụng soạn thảo tài liệu trực tuyến
+## Dự án: Google Docs - Ứng dụng soạn thảo tài liệu trực tuyến
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1.1. Mục đích
 
-Tài liệu này trình bày kết quả phân tích và đặc tả yêu cầu cho hệ thống **VietDocs** — một ứng dụng web soạn thảo tài liệu trực tuyến hỗ trợ cộng tác thời gian thực, tương tự Google Docs. Hệ thống cho phép nhiều người dùng cùng chỉnh sửa một tài liệu đồng thời, quản lý tài liệu theo thư mục, chia sẻ tài liệu với các quyền khác nhau, bình luận, và xuất tài liệu sang định dạng PDF.
+Tài liệu này trình bày kết quả phân tích và đặc tả yêu cầu cho hệ thống **Google Docs** — một ứng dụng web soạn thảo tài liệu trực tuyến hỗ trợ cộng tác thời gian thực. Hệ thống cho phép nhiều người dùng cùng chỉnh sửa một tài liệu đồng thời, quản lý tài liệu theo thư mục, chia sẻ tài liệu với các quyền khác nhau, bình luận, và xuất tài liệu sang định dạng PDF.
 
 Mục đích của tài liệu là xác định rõ ràng các yêu cầu chức năng và phi chức năng, làm cơ sở cho các giai đoạn thiết kế, cài đặt và kiểm thử tiếp theo.
 
 ### 1.2. Phạm vi
 
-Hệ thống VietDocs bao gồm các phạm vi sau:
+Hệ thống Google Docs bao gồm các phạm vi sau:
 
 - **Quản lý tài khoản người dùng**: Đăng ký, đăng nhập, quản lý thông tin cá nhân.
 - **Quản lý tài liệu**: Tạo mới, chỉnh sửa, xóa, tìm kiếm tài liệu.
@@ -94,7 +94,7 @@ Hệ thống VietDocs bao gồm các phạm vi sau:
 
 ```mermaid
 graph TB
-    subgraph "Hệ thống VietDocs"
+    subgraph "Hệ thống Google Docs"
         UC1["Đăng ký tài khoản"]
         UC2["Đăng nhập"]
         UC3["Đăng xuất"]
@@ -190,7 +190,7 @@ graph LR
 | **Mã Use Case** | UC-02 |
 | **Tên** | Đăng nhập hệ thống |
 | **Actor** | Người dùng |
-| **Mô tả** | Người dùng nhập email và mật khẩu để đăng nhập vào hệ thống VietDocs. |
+| **Mô tả** | Người dùng nhập email và mật khẩu để đăng nhập vào hệ thống Google Docs. |
 | **Điều kiện tiên quyết** | Người dùng đã có tài khoản đăng ký trên hệ thống. Người dùng chưa đăng nhập. |
 | **Luồng chính** | 1. Người dùng truy cập trang đăng nhập. <br> 2. Người dùng nhập email và mật khẩu. <br> 3. Người dùng nhấn nút "Đăng nhập". <br> 4. Hệ thống kiểm tra tính hợp lệ của dữ liệu đầu vào. <br> 5. Hệ thống xác thực email và mật khẩu với cơ sở dữ liệu. <br> 6. Hệ thống tạo JWT access token và refresh token. <br> 7. Hệ thống lưu token vào client (localStorage/cookie). <br> 8. Hệ thống chuyển hướng người dùng đến trang Dashboard. |
 | **Luồng thay thế** | 4a. Email hoặc mật khẩu trống → Hiển thị thông báo lỗi "Vui lòng điền đầy đủ thông tin". <br> 5a. Email không tồn tại hoặc mật khẩu sai → Hiển thị thông báo "Email hoặc mật khẩu không chính xác". <br> 5b. Tài khoản bị khóa → Hiển thị thông báo "Tài khoản đã bị khóa". |

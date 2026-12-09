@@ -1,6 +1,6 @@
 # KIỂM THỬ
 
-## Dự án: VietDocs - Ứng dụng soạn thảo tài liệu trực tuyến
+## Dự án: Google Docs - Ứng dụng soạn thảo tài liệu trực tuyến
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 1.1. Phương pháp kiểm thử
 
-Dự án VietDocs áp dụng chiến lược kiểm thử nhiều tầng (multi-level testing strategy):
+Dự án Google Docs áp dụng chiến lược kiểm thử nhiều tầng (multi-level testing strategy):
 
 - **Kiểm thử đơn vị (Unit Testing)**: Kiểm tra từng service, guard, decorator riêng lẻ
 - **Kiểm thử tích hợp (Integration Testing)**: Kiểm tra API endpoints end-to-end
@@ -292,5 +292,5 @@ Sử dụng Chrome DevTools Performance tab và Network tab để đo:
 
 ### 7.3. Kết luận
 
-Hệ thống VietDocs đã đạt **98.4%** tỷ lệ test pass qua 64 test cases ở 5 cấp độ kiểm thử khác nhau. Tất cả các chức năng chính hoạt động đúng theo đặc tả. Các vấn đề bảo mật cơ bản đã được xử lý. Đề xuất bổ sung rate limiting trong phiên bản tiếp theo.
+Hệ thống Google Docs đã đạt **98.4%** tỷ lệ test pass qua 64 test cases ở 5 cấp độ kiểm thử khác nhau. Tất cả các chức năng chính hoạt động đúng theo đặc tả. Các vấn đề bảo mật cơ bản đã được xử lý. Đề xuất bổ sung rate limiting trong phiên bản tiếp theo.
 

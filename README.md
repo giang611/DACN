@@ -1,6 +1,6 @@
-# VietDocs - Ứng Dụng Soạn Thảo Văn Bản Trực Tuyến
+# Google Docs - Ứng Dụng Soạn Thảo Văn Bản Trực Tuyến
 
-> Google Docs Clone được xây dựng bằng NestJS + React
+> Ứng dụng soạn thảo văn bản trực tuyến được xây dựng bằng NestJS + React
 
 ## 🚀 Tính Năng
 

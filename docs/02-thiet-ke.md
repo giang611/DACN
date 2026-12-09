@@ -1,6 +1,6 @@
 # THIẾT KẾ HỆ THỐNG
 
-## Dự án: VietDocs - Ứng dụng soạn thảo tài liệu trực tuyến
+## Dự án: Google Docs - Ứng dụng soạn thảo tài liệu trực tuyến
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 1.1. Mô hình kiến trúc
 
-Hệ thống VietDocs được thiết kế theo kiến trúc **Client-Server** với mô hình **3 tầng (3-tier architecture)**:
+Hệ thống Google Docs được thiết kế theo kiến trúc **Client-Server** với mô hình **3 tầng (3-tier architecture)**:
 
 - **Tầng trình diễn (Presentation Layer)**: React SPA chạy trên trình duyệt
 - **Tầng logic nghiệp vụ (Business Logic Layer)**: NestJS REST API + WebSocket Server
@@ -306,7 +306,7 @@ flowchart TD
 - Thiết kế tối giản, chuyên nghiệp
 - Form đăng nhập: email + password
 - Form đăng ký: họ tên + email + password + xác nhận password
-- Logo VietDocs với icon document
+- Logo Google Docs với icon document
 - Nền gradient xanh-tím
 
 #### Trang Dashboard
