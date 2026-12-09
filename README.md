@@ -4,14 +4,15 @@
 
 ## 🚀 Tính Năng
 
-- ✅ Soạn thảo văn bản rich-text (TipTap Editor)
-- ✅ Cộng tác real-time (WebSocket + Yjs CRDT)
-- ✅ Quản lý tài liệu và thư mục
-- ✅ Chia sẻ tài liệu (quyền xem/sửa)
-- ✅ Bình luận (Comments)
-- ✅ Xuất PDF
-- ✅ Xác thực JWT
-- ✅ Giao diện giống Google Docs
+- ✅ Soạn thảo văn bản rich-text (TipTap Editor, chọn phông/cỡ chữ, định dạng trang A4, thước đo)
+- ✅ Cộng tác real-time (WebSocket + Yjs CRDT, tự hợp nhất khi kết nối lại)
+- ✅ Quản lý tài liệu và cây thư mục đa cấp
+- ✅ Chia sẻ tài liệu (phân quyền Viewer / Editor)
+- ✅ Bình luận & đánh dấu giải quyết (Comments)
+- ✅ Lịch sử phiên bản lai & khôi phục (Snapshot + Unified Diff)
+- ✅ Mục lục tự động (Outline), Tìm & Thay thế (`Ctrl+F`), Đếm từ
+- ✅ Xuất PDF khổ A4 hỗ trợ tiếng Việt Unicode
+- ✅ Xác thực JWT, quản lý hồ sơ & đổi mật khẩu
 
 ## 🛠️ Tech Stack
 
@@ -87,7 +88,6 @@ npm run dev
 
 - Frontend: http://localhost:5173
 - Backend API: http://localhost:3000
-- API Docs: http://localhost:3000/api
 
 ## 📁 Cấu Trúc Dự Án
 
@@ -103,6 +103,7 @@ dacn/
 │   │   ├── shares/         # Chia sẻ tài liệu
 │   │   ├── collaboration/  # Cộng tác real-time
 │   │   ├── comments/       # Bình luận
+│   │   ├── versions/       # Lịch sử phiên bản
 │   │   ├── export/         # Xuất file
 │   │   └── common/         # Guards, decorators
 │   └── test/
@@ -118,12 +119,15 @@ dacn/
     └── public/
 ```
 
-## 📄 Tài Liệu
+## 📄 Tài Liệu Báo Cáo Đồ Án
 
-- [Phân tích & Đặc tả yêu cầu](docs/01-phan-tich-dac-ta.md)
-- [Thiết kế hệ thống](docs/02-thiet-ke.md)
-- [Cài đặt](docs/03-cai-dat.md)
-- [Kiểm thử](docs/04-kiem-thu.md)
+- [Phần mở đầu & Mục lục tổng thể](docs/00-mo-dau-va-muc-luc.md)
+- [Chương 1: Tổng quan đề tài](docs/01-tong-quan-de-tai.md)
+- [Chương 2: Cơ sở lý thuyết và công nghệ sử dụng](docs/02-co-so-ly-thuyet.md)
+- [Chương 3: Phân tích và đặc tả yêu cầu](docs/03-phan-tich-dac-ta.md)
+- [Chương 4: Thiết kế hệ thống](docs/04-thiet-ke-he-thong.md)
+- [Chương 5: Cài đặt và kết quả đạt được](docs/05-cai-dat-trien-khai.md)
+- [Chương 6: Kết luận, hướng phát triển & Tài liệu tham khảo](docs/06-ket-luan-huong-phat-trien.md)
 
 ## 👥 Tác Giả
 
